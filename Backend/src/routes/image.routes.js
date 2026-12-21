@@ -8,7 +8,7 @@ const authMiddleware = require("../middlewares/auth.middleware")
 router.post("/upload", optionalAuthMiddleware.optionalAuth , uploadMiddleware.single("image"),uploadController.uploadImage)
 
 router.get("/my-images", authMiddleware.authUser ,  uploadController.getMyImages)
-router.get("/:id", authMiddleware.authUser, uploadController.getImageById);
+
 router.post("/detect",authMiddleware.authUser, uploadMiddleware.single("image"),uploadController.detectImage
 )
 
