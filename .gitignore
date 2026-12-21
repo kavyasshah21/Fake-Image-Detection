@@ -1,59 +1,55 @@
 # Environment variables and secrets
-
 .env
 .env.*
 !.env.example
 
 # Node.js dependencies
-
 node_modules/
 
 # Production build output
-
 dist/
+build/
 
 # Python virtual environments
-
 venv/
 .venv/
+env/
 
 # Python cache files
-
-**pycache**/
+__pycache__/
 *.py[cod]
 
 # Machine learning model weights
-
 *.pth
 *.pt
 *.ckpt
 *.onnx
 
 # Debug logs
-
+*.log
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Local development and operating system files
-
+# Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
 *.local
 
 # Editor and IDE files
-
 .vscode/
 .idea/
 
 # Test coverage
-
 coverage/
 
-# Local Git backups - do not upload
+# Python test and tooling caches
+.pytest_cache/
+.mypy_cache/
 
+# Local Git backups
 .git-empty-backup/
 Backend-backup/
 Backend/.git-backup-preserved/

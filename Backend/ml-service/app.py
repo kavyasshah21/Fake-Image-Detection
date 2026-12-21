@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify # type: ignore
+from flask import Flask, request, jsonify
 from model import analyze_image
 
 app = Flask(__name__)
